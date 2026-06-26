@@ -1,0 +1,90 @@
+/* ── HERO ── */
+.portfolio-hero {
+  background-image: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1400&q=80');
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  padding: 80px 8% 70px;
+}
+
+.portfolio-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(44, 24, 16, 0.70);
+}
+
+.portfolio-hero__content {
+  position: relative;
+  z-index: 1;
+  max-width: 620px;
+}
+
+/* ── PROJECTS SECTION ── */
+.portfolio-section {
+  background: var(--beige);
+}
+
+.portfolio-projects {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+/* "How to add images" helper note */
+.portfolio-add-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  background: rgba(74, 124, 89, 0.08);
+  border: 1px solid rgba(74, 124, 89, 0.25);
+  border-radius: var(--radius-sm);
+  padding: 14px 18px;
+  max-width: 700px;
+}
+
+.portfolio-add-note span {
+  font-size: 18px;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.portfolio-add-note p {
+  font-size: 0.85rem;
+  color: #4a5c45;
+  line-height: 1.65;
+}
+
+.portfolio-add-note code {
+  background: rgba(74, 124, 89, 0.12);
+  padding: 1px 6px;
+  border-radius: 4px;
+  font-family: monospace;
+  font-size: 0.82rem;
+}
+
+/* ── CTA ── */
+.portfolio-cta {
+  background: var(--darkbrown);
+  padding: 80px 8%;
+  text-align: center;
+}
+
+.portfolio-cta h2 {
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  color: var(--white);
+  margin-bottom: 12px;
+}
+
+.portfolio-cta p {
+  color: rgba(255, 255, 255, 0.7);
+  margin-bottom: 32px;
+}
+
+.portfolio-cta__actions {
+  display: flex;
+  gap: 14px;
+  justify-content: center;
+  flex-wrap: wrap;
+}

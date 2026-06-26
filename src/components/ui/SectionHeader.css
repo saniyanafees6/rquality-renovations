@@ -1,0 +1,38 @@
+.section-header {
+  margin-bottom: 52px;
+  max-width: 640px;
+}
+
+.section-header__label {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--green);
+  margin-bottom: 10px;
+}
+
+.section-header__title {
+  font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+  color: var(--darkbrown);
+  margin-bottom: 14px;
+}
+
+.section-header__subtitle {
+  font-size: 1rem;
+  color: #6b5040;
+  line-height: 1.7;
+}
+
+/* Dark variant (used on coloured section backgrounds) */
+.section-header--dark .section-header__label {
+  color: var(--tan);
+}
+
+.section-header--dark .section-header__title {
+  color: var(--white);
+}
+
+.section-header--dark .section-header__subtitle {
+  color: rgba(255, 255, 255, 0.7);
+}

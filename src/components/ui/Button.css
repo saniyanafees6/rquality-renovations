@@ -1,0 +1,81 @@
+.btn {
+  display: inline-block;
+  padding: 13px 28px;
+  border-radius: var(--radius-sm);
+  font-family: 'Inter', sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  border: 2px solid transparent;
+  transition: background var(--transition), color var(--transition),
+    border-color var(--transition), transform 0.15s ease;
+  white-space: nowrap;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+}
+
+/* Primary */
+.btn--primary {
+  background: var(--brown);
+  color: var(--white);
+  border-color: var(--brown);
+}
+
+.btn--primary:hover {
+  background: var(--darkbrown);
+  border-color: var(--darkbrown);
+}
+
+/* Outline */
+.btn--outline {
+  background: transparent;
+  color: var(--brown);
+  border-color: var(--brown);
+}
+
+.btn--outline:hover {
+  background: var(--brown);
+  color: var(--white);
+}
+
+/* Outline on dark background */
+.btn--outline-light {
+  background: transparent;
+  color: var(--white);
+  border-color: rgba(255, 255, 255, 0.6);
+}
+
+.btn--outline-light:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: var(--white);
+}
+
+/* Ghost (text only) */
+.btn--ghost {
+  background: transparent;
+  color: var(--brown);
+  border-color: transparent;
+  padding-left: 0;
+  padding-right: 0;
+}
+
+.btn--ghost:hover {
+  color: var(--darkbrown);
+  transform: none;
+}
+
+/* Tan accent (for dark section CTAs) */
+.btn--tan {
+  background: var(--tan);
+  color: var(--white);
+  border-color: var(--tan);
+  font-weight: 700;
+}
+
+.btn--tan:hover {
+  background: #9A7C10;
+  border-color: #9A7C10;
+}
